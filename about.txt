@@ -1,0 +1,3 @@
+Name: Yashraj Jagtap
+Favorite Programming Language: Python
+What I learned: Basics of Git, repositories, commits, and pushing to GitHub
